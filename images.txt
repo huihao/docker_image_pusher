@@ -7,5 +7,5 @@ docker.io/library/zookeeper:3.8
 docker.io/apache/rocketmq:4.9.7
 docker.io/library/maven:3.8.8-eclipse-temurin-8
 docker.io/library/eclipse-temurin:8-jre
-ghcr.io/smanx/deepseek-harness:latest
+ghcr.io/smanx/deepseek-harness:admin-latest
 ghcr.io/coder/coder:latest
