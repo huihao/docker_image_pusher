@@ -9,3 +9,4 @@ docker.io/library/maven:3.8.8-eclipse-temurin-8
 docker.io/library/eclipse-temurin:8-jre
 ghcr.io/smanx/deepseek-harness:admin-latest
 ghcr.io/coder/coder:latest
+docker.io/library/mysql:8.4
